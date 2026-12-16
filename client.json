@@ -1,0 +1,13 @@
+{
+  "client_id": "https://ciroartz.github.io/fleet-oauth-client/client.json",
+  "client_name": "fleet MCP bridge",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1/oauth/callback",
+    "http://localhost/oauth/callback",
+    "http://127.0.0.1/oauth/paste-callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
